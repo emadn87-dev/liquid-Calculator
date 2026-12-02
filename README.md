@@ -4,7 +4,7 @@ A sleek front-end project crafted with love using HTML, CSS, and pure JavaScript
 
 ## 🚀 Live Demo
 
-Experience the site live at 👉 [S00N](#)
+Experience the site live at 👉 [Click Me](https://emadn87-dev.github.io/liquid-Calculator/)
 
 ## Demo Preview 📸  
 ![Demo pic](assets/calshot.png)
