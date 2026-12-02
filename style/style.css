@@ -119,13 +119,10 @@ body {
 @media (max-width: 400px) {
     .calculator-container {
         width: 100%;
-        height: 100vh;
-        border-radius: 0;
+        height: 90vh;
         display: flex;
         flex-direction: column;
         justify-content: flex-end;
-        padding-bottom: 40px;
-        border: none;
     }
 
     .display-container {
